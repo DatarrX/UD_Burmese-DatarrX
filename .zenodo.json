@@ -1,15 +1,19 @@
 {
   "title": "UD_Burmese-DatarrX: A Burmese-Centric Universal Dependencies Treebank",
   "upload_type": "dataset",
+  "description": "A Burmese-centric Universal Dependencies (UD) treebank containing gold-annotated sentences in CoNLL-U format.",
+  "language": "mya",
   "license": "cc-by-4.0",
   "creators": [
     {
       "name": "Khant Sint Heinn",
-      "affiliation": "DatarrX Foundation"
+      "affiliation": "DatarrX Foundation",
+      "orcid": "0009-0004-9209-1540"
     },
     {
       "name": "Ah Maung Oo",
-      "affiliation": "DatarrX Foundation"
+      "affiliation": "DatarrX Foundation",
+      "orcid": "0009-0005-9105-9722"
     }
   ],
   "keywords": [
@@ -19,5 +23,12 @@
     "Treebank",
     "NLP",
     "CoNLL-U"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://datarrx.org",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
   ]
 }

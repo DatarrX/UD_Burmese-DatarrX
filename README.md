@@ -7,7 +7,7 @@
 [![UD Validation](https://img.shields.io/badge/UD_Validation-Level_1--3_Passed-brightgreen?style=flat-square)](https://universaldependencies.org/)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-blue?style=flat-square)](https://creativecommons.org/licenses/by/4.0/)
 [![Documentation](https://img.shields.io/badge/Docs-ud.datarrx.org-informational?style=flat-square)](https://ud.datarrx.org)
-[![DOI](https://img.shields.io/badge/DOI-Zenodo_Pending-yellow?style=flat-square)](#citation)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25559515.svg)](#citation)
 
 </div>
 
@@ -111,7 +111,8 @@ If you use **UD_Burmese-DatarrX** in your research or software, please cite it a
   title        = {{UD\_Burmese-DatarrX}: A Burmese-Centric Universal Dependencies Treebank},
   author       = {Khant Sint Heinn and Ah Maung Oo},
   year         = {2026},
-  publisher    = {DatarrX Foundation},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25559515},
   howpublished = {\url{https://ud.datarrx.org}},
   note         = {1,000 gold-annotated sentences, CC BY 4.0}
 }
