@@ -1,0 +1,23 @@
+{
+  "title": "UD_Burmese-DatarrX: A Burmese-Centric Universal Dependencies Treebank",
+  "upload_type": "dataset",
+  "license": "cc-by-4.0",
+  "creators": [
+    {
+      "name": "Khant Sint Heinn",
+      "affiliation": "DatarrX Foundation"
+    },
+    {
+      "name": "Ah Maung Oo",
+      "affiliation": "DatarrX Foundation"
+    }
+  ],
+  "keywords": [
+    "Universal Dependencies",
+    "Burmese",
+    "Myanmar",
+    "Treebank",
+    "NLP",
+    "CoNLL-U"
+  ]
+}
